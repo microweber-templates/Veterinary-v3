@@ -1,0 +1,25 @@
+{
+    "name": "microweber-templates/veterinary",
+    "description": "Veterinary — a standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "veterinary",
+        "clinic",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://veterinary.sites.microweber.page/",
+        "target-dir": "Veterinary"
+    },
+    "license": "MIT"
+}

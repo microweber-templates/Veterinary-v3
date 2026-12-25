@@ -1,0 +1,249 @@
+/* =============================================================================
+   Veterinary template - identity styles (scoped under body.Veterinary).
+   Ported from the legacy Veterinary (Big-based) template. Grid classes rely on
+   mw-framework.css (Bootstrap 5), linked before this file in index.blade.php.
+   ============================================================================= */
+
+body.Veterinary {
+    font-family: Jost, sans-serif;
+    color: var(--mw-body-color, #212529);
+    margin: 0;
+    background: #ffffff;
+}
+
+body.Veterinary a {
+    text-decoration: none;
+}
+
+body.Veterinary h1,
+body.Veterinary h2,
+body.Veterinary h3,
+body.Veterinary h4,
+body.Veterinary h5,
+body.Veterinary h6 {
+    font-family: Jost, sans-serif;
+    color: var(--mw-heading-color, #212529);
+}
+
+/* ----- Header / masthead ----- */
+body.Veterinary .vet-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #ffffff;
+    border-bottom: 1px solid #f0efed;
+    backdrop-filter: saturate(180%) blur(20px);
+}
+
+body.Veterinary .vet-header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 72px;
+    padding: 8px 0;
+}
+
+body.Veterinary .vet-logo {
+    display: inline-flex;
+    align-items: center;
+}
+
+body.Veterinary .vet-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+body.Veterinary .vet-nav a {
+    color: #212529;
+    transition: color .3s ease;
+}
+
+body.Veterinary .vet-nav a:hover,
+body.Veterinary .vet-nav a.active {
+    color: var(--mw-primary-color, #f4a261);
+}
+
+body.Veterinary .vet-nav-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+body.Veterinary .vet-nav-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #212529;
+}
+
+/* ----- Hero ----- */
+body.Veterinary .vet-hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+}
+
+body.Veterinary .vet-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.38);
+}
+
+body.Veterinary .vet-hero-copy {
+    position: relative;
+    z-index: 1;
+    padding: 80px 0;
+}
+
+body.Veterinary .vet-hero-title {
+    color: #ffffff;
+    font-size: var(--mw-heading-one, 64px);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+body.Veterinary .vet-hero-lede {
+    color: #ffffff;
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+}
+
+/* ----- Shared section rhythm ----- */
+body.Veterinary .vet-features,
+body.Veterinary .vet-video,
+body.Veterinary .vet-gallery,
+body.Veterinary .vet-content,
+body.Veterinary .vet-blog,
+body.Veterinary .vet-testimonials {
+    padding: 72px 0;
+}
+
+body.Veterinary .vet-section-title {
+    color: #212529;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+body.Veterinary .vet-section-lede {
+    color: #4b4b4b;
+    margin-bottom: 1.5rem;
+}
+
+/* ----- Features ----- */
+body.Veterinary .vet-feature-icon {
+    font-size: 48px;
+    color: var(--mw-primary-color, #f4a261);
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+body.Veterinary .vet-feature p {
+    color: #4b4b4b;
+}
+
+/* ----- Content band ----- */
+body.Veterinary .vet-content-icon {
+    font-size: 64px;
+    color: var(--mw-primary-color, #f4a261);
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+/* ----- Footer ----- */
+body.Veterinary .vet-footer {
+    background: #ffffff;
+    border-top: 1px solid #f0efed;
+    padding: 56px 0 24px;
+    color: #212529;
+}
+
+body.Veterinary .vet-footer-title {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+body.Veterinary .vet-footer-small {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+body.Veterinary .vet-footer a {
+    color: var(--mw-footer-link-color, #f4a261);
+}
+
+body.Veterinary .vet-footer-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    list-style: none;
+    padding-left: 0;
+    margin-top: 1rem;
+}
+
+body.Veterinary .vet-footer-bottom {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #f0efed;
+    color: #6c757d;
+}
+
+/* ----- Back to top ----- */
+body.Veterinary #vet-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 30;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+body.Veterinary #vet-to-top.is-visible {
+    display: inline-flex;
+}
+
+/* ----- Responsive ----- */
+@media (max-width: 991px) {
+    body.Veterinary .vet-nav-toggle {
+        display: flex;
+    }
+
+    body.Veterinary .vet-nav {
+        display: none;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        flex-direction: column;
+        gap: 0;
+        background: #ffffff;
+        border-bottom: 1px solid #f0efed;
+        padding: 12px 20px;
+    }
+
+    body.Veterinary .vet-nav.open {
+        display: flex;
+    }
+
+    body.Veterinary .vet-hero-title {
+        font-size: 40px;
+    }
+}
