@@ -51,9 +51,9 @@ description: Home
                 <div class="container vet-hero-copy">
                     <div class="row">
                         <div class="col-12 col-lg-8 mx-auto text-center">
-                            <h1 class="vet-hero-title">Describe your company</h1>
-                            <p class="vet-hero-lede">Describe your company and services with few words and explain why you are the best choice.</p>
-                            <module type="btn" button_style="btn-primary" button_size="btn-lg px-5" text="Call to action"/>
+                            <h1 class="vet-hero-title">Gentle care for the pets you love</h1>
+                            <p class="vet-hero-lede">Checkups, vaccinations, dental care and same-day emergency visits for dogs, cats and small animals, from a team that treats every pet like family.</p>
+                            <module type="btn" button_style="btn-primary" button_size="btn-lg px-5" text="Book a visit"/>
                         </div>
                     </div>
                 </div>
@@ -63,23 +63,23 @@ description: Home
                 <div class="container">
                     <div class="row text-center">
                         <div class="col-12 col-lg-8 mx-auto">
-                            <h4 class="vet-section-title">The Feature Title</h4>
+                            <h4 class="vet-section-title">Complete Care for Every Stage of Life</h4>
                         </div>
                     </div>
                     <div class="row text-center mt-5">
                         <div class="col-12 col-md-6 col-lg-4 mb-5 vet-feature">
                             <i class="vet-feature-icon mw-micon-Add-User"></i>
-                            <p class="mt-4">To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p class="mt-4">Regular checkups and vaccinations keep your dog or cat healthy and catch small problems before they become serious.</p>
                             <module type="btn" button_style="btn-outline-primary" button_size="btn-md" text="Learn More"/>
                         </div>
                         <div class="col-12 col-md-6 col-lg-4 mb-5 vet-feature">
                             <i class="vet-feature-icon mw-micon-Add-UserStar"></i>
-                            <p class="mt-4">To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p class="mt-4">Gentle dental cleanings and safe, modern surgery, with careful pain control and a calm recovery for your pet.</p>
                             <module type="btn" button_style="btn-outline-primary" button_size="btn-md" text="Learn More"/>
                         </div>
                         <div class="col-12 col-md-6 col-lg-4 mb-5 vet-feature">
                             <i class="vet-feature-icon mw-micon-Administrator"></i>
-                            <p class="mt-4">To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p class="mt-4">Urgent illness or injury? Our emergency team sees pets quickly and keeps you informed at every step.</p>
                             <module type="btn" button_style="btn-outline-primary" button_size="btn-md" text="Learn More"/>
                         </div>
                     </div>
@@ -90,8 +90,8 @@ description: Home
                 <div class="container">
                     <div class="row text-center">
                         <div class="col-12 col-lg-10 mx-auto">
-                            <h2 class="vet-section-title">Share your story <br> with a video</h2>
-                            <p class="vet-section-lede">Authenticity is key. <br> Share your journey, your passion, and the real reason behind your venture. <br> People connect with genuine stories.</p>
+                            <h2 class="vet-section-title">Meet our team <br> and tour the clinic</h2>
+                            <p class="vet-section-lede">Anxious about the first visit? <br> Take a look inside our calm, fear-free exam rooms <br> and meet the vets who will care for your pet.</p>
                             <module type="video" height="500"/>
                         </div>
                     </div>
@@ -109,8 +109,8 @@ description: Home
                     <div class="row text-center">
                         <div class="col-12 col-lg-8 mx-auto">
                             <i class="vet-content-icon mw-micon-Anchor"></i>
-                            <h3 class="vet-section-title">Your Story Should Evolve Over Time</h3>
-                            <p class="vet-section-lede">Update your audience on new developments and how <br> you're overcoming challenges.</p>
+                            <h3 class="vet-section-title">Care That Grows With Your Pet</h3>
+                            <p class="vet-section-lede">From first puppy and kitten shots to senior wellness plans, <br> we adapt every step to your pet's changing needs.</p>
                         </div>
                     </div>
                 </div>
@@ -126,8 +126,8 @@ description: Home
                 <div class="container">
                     <div class="row text-center">
                         <div class="col-12 col-lg-8 mx-auto">
-                            <h5 class="vet-section-title">Pictures In The Sky</h5>
-                            <p class="vet-section-lede">The $79 iWork '08 appears to be a good deal for anyone needing an affordable office suite for the Mac. Apple has finally added a spreadsheet application. At first glance, Numbers is an elegant no-brainer for anyone migrating from Microsoft Excel.</p>
+                            <h5 class="vet-section-title">Happy Pets, Happy Owners</h5>
+                            <p class="vet-section-lede">Hear from families whose dogs, cats and small pets have been treated at our clinic. Their kind words show the gentle, attentive care we aim to give at every visit.</p>
                         </div>
                     </div>
                     <module type="testimonials" template="skin-10" project_name="Testimonials 1"/>
@@ -141,8 +141,8 @@ description: Home
         <div class="container">
             <div class="row text-md-start text-center">
                 <div class="col-lg-5 mb-4">
-                    <p class="vet-footer-title">Website Builder and CMS</p>
-                    <p class="vet-footer-small">This is a website builder and content management system of new generation.</p>
+                    <p class="vet-footer-title">Veterinary Clinic</p>
+                    <p class="vet-footer-small">Compassionate veterinary care for dogs, cats and small animals, with emergency visits welcome.</p>
                     <module type="menu" class="vet-footer-menu" template="simple" name="footer_menu"/>
                 </div>
                 <div class="col-lg-4 mb-4">
